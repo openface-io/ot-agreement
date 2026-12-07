@@ -4,7 +4,7 @@ This paper studies an Optimal Transport metric for measuring agreement between
 object detection annotations, accounting for differences in object presence,
 bounding box location, and class labels.
 
-Accepted to [ACCV 2026](https://accv2026.org/). Read the [preprint on arXiv](https://arxiv.org/abs/2610.19912).
+Read the paper in [ACCV 2026 Proceedings](https://openaccess.thecvf.com/content/ACCV2026/html/Prokhorov_Quantifying_Annotation_Agreement_in_Object_Detection_with_Optimal_Transport_ACCV_2026_paper.html). Also see the [preprint on arXiv](https://arxiv.org/abs/2610.19912).
 
 ## Installation
 
@@ -63,9 +63,11 @@ poetry run python -m ot_agreement.create_paper_figures
 
 ```bibtex
 @inproceedings{prokhorov2026quantifying,
-  title={Quantifying Annotation Agreement in Object Detection with Optimal Transport},
-  author={Prokhorov, Kirill and Kalinin, Alexandr A},
-  booktitle={Asian Conference on Computer Vision (ACCV)},
-  year={2026}
+    author    = {Prokhorov, Kirill and Kalinin, Alexandr A.},
+    title     = {Quantifying Annotation Agreement in Object Detection with Optimal Transport},
+    booktitle = {Proceedings of the Asian Conference on Computer Vision (ACCV)},
+    month     = {December},
+    year      = {2026},
+    pages     = {4471-4486}
 }
 ```
